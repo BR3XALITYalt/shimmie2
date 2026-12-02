@@ -1,0 +1,13 @@
+
+run:
+  port: 8000
+  env:
+    UID: "1000"
+    GID: "1000"
+    SHM_NICE_URLS: "true"
+    PHP_INI_UPLOAD_MAX_FILESIZE: "50M"
+    PHP_INI_POST_MAX_SIZE: "50M"
+
+resources:
+  memory: 1g
+  cpu: 1.0
